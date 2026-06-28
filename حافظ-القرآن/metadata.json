@@ -1,0 +1,6 @@
+{
+  "name": "حافظ القرآن",
+  "description": "تطبيق متكامل لمتابعة حفظ القرآن الكريم ومراجعته اليومية والأسبوعية مع تقويم تاريخي مفصل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
